@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap');
+
+
+header {
+    background-color: #f9e1c2;
+    padding: 0.7rem;
+    text-align: center;
+    font-size: 1.25rem;
+    color: #4d3025;
+    font-family: 'Kalam', 'Segoe Print', cursive;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+body {
+    margin: 0;
+    background-color: #fff4e4;
+    color: #4d3025;
+    font-family: 'Kalam', 'Segoe Print', cursive;
+    font-size: 1.125rem;
+    line-height: 1.6;
+}
+
+.carta {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 42rem;
+    margin-inline: auto;
+    padding: clamp(2rem, 7vw, 4rem) clamp(1rem, 5vw, 2rem);
+    overflow-wrap: anywhere;
+}
+
+h1,
+h2 {
+    line-height: 1.2;
+}
+
+h1 {
+    margin: 0 0 1.75rem;
+    font-size: clamp(2rem, 6vw, 3rem);
+    text-align: center;
+    background-color:rgb(249, 225, 194);
+    border: 1px solid rgb(255, 247, 247);
+    border-radius: 0.6rem;
+    box-shadow: 4px 5px 4px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    margin: 0 0 0.65rem;
+    text-align: center;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    background-color:rgb(249, 225, 194);
+    border: 1px solid rgb(255, 247, 247);
+    border-radius: 0.6rem;
+    box-shadow: 4px 5px 4px rgba(0, 0, 0, 0.3);
+}
+
+p {
+    margin: 0;
+    text-align: justify;
+}
+
+.dibujo {
+    display: block;
+    width: min(100%, 20rem);
+    height: auto;
+    margin: 2.25rem auto;
+}
+
+
+
+footer {
+    background-color: #f9e1c2;
+    margin-top: 2rem;
+    padding: 0.7rem;
+    text-align: center;
+    font-size: 0.875rem;
+    color: #4d3025;
+}
+@media (max-width: 36rem) {
+    h1,
+    h2 {
+        padding-inline: 0.5rem;
+    }
+
+    p {
+        text-align: start;
+    }
+
+    .dibujo {
+        margin-block: 1.75rem;
+    }
+}
